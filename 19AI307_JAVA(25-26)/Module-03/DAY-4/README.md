@@ -1,4 +1,4 @@
-# Ex.No:3(D) INTERFACE 
+# Ex.No:3(D) INTERFACE
 
 ## QUESTION:
 Two types of traffic controllers decide whether a vehicle can pass based on signal color. The decision logic varies by controller.
