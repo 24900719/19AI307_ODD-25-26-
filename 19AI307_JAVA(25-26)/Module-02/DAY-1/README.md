@@ -12,7 +12,6 @@ To define a class Car with attributes brand, color, and year; create two objects
      String color
      int year
  and a method printDetails() to display these values.
-
 2. In the main() method, create a Scanner object to read user inputs.
 
 3. Create the first object car1 and read its brand, color, and year from the user.
