@@ -37,6 +37,7 @@ RegisterNumber:212224040298
 ```
 
 
+```
 import java.io.*;
 import java.util.Scanner;
 
@@ -64,10 +65,12 @@ public class Main{
         
         System.out.println("Number of words in the file: " + count);
     }
-}
-```
+    
+  }
 
 ```
+
+
 
 ## SOURCE CODE:
 Compile the program using
